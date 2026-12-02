@@ -6,3 +6,6 @@ const genreController = require("../controller/genreController");
 const authMiddleware = require("../Middleware/authMiddleware");
 const uploadMiddleware = require("../Middleware/uploadMiddleware");
 
+router.post("/register", penulisController.register);
+router.post("/login", penulisController.login);
+
